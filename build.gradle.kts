@@ -50,6 +50,8 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-validation")
     // NanoID
     implementation("com.aventrix.jnanoid:jnanoid:2.0.0")
+    // WebSocket
+    implementation("org.springframework.boot:spring-boot-starter-websocket")
     // Test ETC
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
