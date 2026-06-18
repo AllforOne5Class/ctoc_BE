@@ -37,4 +37,8 @@ class Member protected constructor(
             )
         }
     }
+
+    fun isHost(): Boolean {
+        return role == MemberRole.HOST
+    }
 }

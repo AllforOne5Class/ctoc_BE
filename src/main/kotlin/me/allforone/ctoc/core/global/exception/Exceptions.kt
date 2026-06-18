@@ -11,3 +11,13 @@ class CustomBadRequestException(
     status = status,
     message = message,
 )
+
+class CustomForbiddenException(
+    code: String = "FORBIDDEN",
+    status: HttpStatus = HttpStatus.FORBIDDEN,
+    override val message: String = "Forbidden",
+) : BaseException(
+    code = code,
+    status = status,
+    message = message,
+)

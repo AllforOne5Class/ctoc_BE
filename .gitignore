@@ -40,5 +40,6 @@ out/
 .kotlin
 
 #
-application.yaml
+application*.yaml
 data/*
+deploy.sh
