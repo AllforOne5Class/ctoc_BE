@@ -17,7 +17,6 @@ import org.hibernate.validator.constraints.URL
 import org.springframework.web.bind.annotation.PostMapping
 import org.springframework.web.bind.annotation.RequestBody
 import org.springframework.web.bind.annotation.RestController
-import java.util.*
 
 data class MemberSignupRequest(
     @Schema(
@@ -38,11 +37,11 @@ data class MemberSignupRequest(
 
 class MemberSignupResponse(
     @Schema(
-        description = "MemberId",
+        description = "Identifier Code",
         required = true
     )
-    override val data: UUID
-) : CustomResponseEntity<UUID>()
+    override val data: String
+) : CustomResponseEntity<String>()
 
 @Tag(name = "Member Signup")
 @RestController
@@ -72,6 +71,6 @@ class MemberSignupVSA(
         // 저장
         memberRepo.save(newMember)
 
-        return MemberSignupResponse(data = newMember.id)
+        return MemberSignupResponse(data = newMember.identifierCode)
     }
 }

@@ -35,6 +35,8 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-h2console")
     runtimeOnly("com.h2database:h2")
     annotationProcessor("org.springframework.boot:spring-boot-configuration-processor")
+    // postgresql
+    runtimeOnly("org.postgresql:postgresql")
     // data jpa
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
     testImplementation("org.springframework.boot:spring-boot-starter-data-jpa-test")
@@ -48,6 +50,8 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     // validator
     implementation("org.springframework.boot:spring-boot-starter-validation")
+    // AWS
+    implementation("software.amazon.awssdk:s3:2.46.1")
     // NanoID
     implementation("com.aventrix.jnanoid:jnanoid:2.0.0")
     // WebSocket

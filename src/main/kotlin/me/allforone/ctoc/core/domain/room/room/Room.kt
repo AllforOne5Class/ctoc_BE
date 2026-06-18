@@ -5,6 +5,8 @@ import me.allforone.ctoc.core.domain.base.BaseEntity
 import me.allforone.ctoc.core.domain.member.Member
 import me.allforone.ctoc.core.domain.room.room.member.RoomMember
 import me.allforone.ctoc.core.domain.room.room.message.RoomMessage
+import org.hibernate.annotations.OnDelete
+import org.hibernate.annotations.OnDeleteAction
 import java.util.*
 
 @Entity
@@ -17,6 +19,7 @@ class Room protected constructor(
         name = "owner_id",
         nullable = false,
     )
+    @OnDelete(OnDeleteAction.CASCADE)
     var owner: Member,
 
     @OneToMany(
@@ -65,9 +68,9 @@ class Room protected constructor(
                     )
                 )
 
-                qrCodeUrl = "https://quickchart.io/qr?text=https://google.com"
+                qrCodeUrl =
+                    "https://quickchart.io/qr?text=https://allforone-mauve.vercel.app?roomId=${this.id}"
             }
-
 
             return room
         }

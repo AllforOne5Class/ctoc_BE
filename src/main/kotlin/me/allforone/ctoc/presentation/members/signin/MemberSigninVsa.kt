@@ -44,9 +44,8 @@ class MemberSigninVSA(
     ): MemberSigninResponse {
         // 이미 가입된 회원인지 확인
         memberRepo.run {
-            findByIdentifierCode(req.identifierCode)?.let {
-                throw NotFoundMemberException()
-            }
+            findByIdentifierCode(req.identifierCode)
+                ?: throw NotFoundMemberException()
         }
 
         return MemberSigninResponse(data = true)

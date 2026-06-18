@@ -1,6 +1,7 @@
 package me.allforone.ctoc.presentation.members.members.dto
 
 import io.swagger.v3.oas.annotations.media.Schema
+import me.allforone.ctoc.core.domain.member.Member
 import me.allforone.ctoc.core.domain.member.MemberRole
 import java.time.LocalDateTime
 import java.util.*
@@ -35,4 +36,16 @@ data class MemberDto(
         required = true
     )
     val createdAt: LocalDateTime,
-)
+) {
+    companion object {
+        fun fromEntity(e: Member): MemberDto {
+            return MemberDto(
+                id = e.id,
+                nickname = e.nickname,
+                profileImageUrl = e.profileImageUrl,
+                role = e.role,
+                createdAt = e.createdAt
+            )
+        }
+    }
+}

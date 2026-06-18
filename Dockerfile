@@ -12,4 +12,4 @@ COPY build/libs/*-SNAPSHOT.jar app.jar
 EXPOSE 8080
 
 # 5. 컨테이너가 시작될 때 스프링 부트를 실행할 명령어 정의
-ENTRYPOINT ["java", "-jar", "app.jar"]
+ENTRYPOINT ["java", "-jar", "app.jar", "--spring.profiles.active=prod"]

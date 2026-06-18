@@ -1,0 +1,51 @@
+[
+  {
+    "id": "SILLA_GOLDEN_CROWN_KEYRING",
+    "category": "역사·유물",
+    "nameKo": "신라 금관",
+    "nameEn": "Silla Golden Crown Keyring",
+    "description": "신라 왕과 귀족이 착용한 황금 왕관이다. 신라의 강력한 왕권과 화려한 금세공 기술을 보여준다."
+  },
+  {
+    "id": "GEOBUKSEON_TURTLE_SHIP_BOTTLE_OPENER",
+    "category": "역사·유물",
+    "nameKo": "거북선",
+    "nameEn": "Geobukseon (Turtle Ship) Bottle Opener",
+    "description": "임진왜란 당시 이순신 장군이 이끈 조선 수군의 전투함이다. 강력한 화포와 방어력을 갖춰 일본 수군을 격파하는 데 큰 역할을 했다."
+  },
+  {
+    "id": "ANCIENT_GREEK_HELMET_KEYRING",
+    "category": "고전·문학·사상",
+    "nameKo": "고대 그리스 투구",
+    "nameEn": "Ancient Greek Helmet Keyring",
+    "description": "고대 그리스 전사들이 전투에서 착용한 방어구이다. 전사의 신분과 군사 문화를 보여주는 유물이다."
+  },
+  {
+    "id": "MAPAE_SECRET_ROYAL_INSPECTOR_S_HORSE_BADGE_CASE",
+    "category": "역사·유물",
+    "nameKo": "암행어사 마패",
+    "nameEn": "Mapae (Secret Royal Inspector's Horse Badge) Case",
+    "description": "조선 시대 암행어사에게 지급된 신분 증표이다. 왕의 명령으로 지방 관리를 감찰하고 백성의 억울함을 살피는 권한을 상징했다."
+  },
+  {
+    "id": "PARTHENON_PLASTER_AIR_FRESHENER",
+    "category": "고전·문학·사상",
+    "nameKo": "파르테논 신전",
+    "nameEn": "Parthenon Plaster Air Freshener",
+    "description": "고대 그리스가 수호신 아테나에게 바치기 위해 건설한 신전이다. 민주주의와 고전 건축을 상징하는 세계적인 문화유산이다."
+  },
+  {
+    "id": "AZTEC_SUN_STONE_COASTER",
+    "category": "고전·문학·사상",
+    "nameKo": "아스테카 태양의 돌",
+    "nameEn": "Aztec Sun Stone Coaster",
+    "description": "아스테카 문명의 우주관과 달력 체계를 새긴 거대한 석조 유물이다. 멕시코 고대 문명을 상징하는 대표 유산이다."
+  },
+  {
+    "id": "TUTANKHAMUN_GOLDEN_MASK_BOOKMARK",
+    "category": "고전·문학·사상",
+    "nameKo": "투탕카멘 황금가면",
+    "nameEn": "Tutankhamun Golden Mask Bookmark",
+    "description": "고대 이집트 파라오 투탕카멘의 무덤에서 발견된 황금 가면이다. 이집트 왕실의 권위와 화려한 문화를 상징하는 유물이다."
+  }
+]

@@ -21,4 +21,19 @@ class AssetMetadata protected constructor(
 
     @Column(name = "description", nullable = false)
     var description: String,
-) : BaseEntity()
+) : BaseEntity() {
+    companion object {
+        fun create(
+            assetKey: String,
+            title: String,
+            description: String
+        ): AssetMetadata {
+            return AssetMetadata(
+                assetKey = assetKey,
+                title = title,
+                description = description
+            )
+
+        }
+    }
+}

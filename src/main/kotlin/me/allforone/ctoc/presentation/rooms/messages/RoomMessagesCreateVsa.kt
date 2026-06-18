@@ -3,6 +3,7 @@ package me.allforone.ctoc.presentation.rooms.messages
 import io.swagger.v3.oas.annotations.Operation
 import io.swagger.v3.oas.annotations.media.Schema
 import io.swagger.v3.oas.annotations.tags.Tag
+import jakarta.transaction.Transactional
 import jakarta.validation.Valid
 import jakarta.validation.constraints.NotEmpty
 import me.allforone.ctoc.core.domain.member.MemberRepo
@@ -57,6 +58,7 @@ class RoomMessagesCreateVsa(
 ) {
     @Operation(summary = "방 채팅 메세지 생성")
     @PostMapping("/api/v1/rooms/{roomId}/messages")
+    @Transactional
     fun create(
         @PathVariable roomId: UUID,
         @RequestBody @Valid req: RoomMessagesCreateRequest
@@ -73,10 +75,11 @@ class RoomMessagesCreateVsa(
 
         val newRoomMessage = RoomMessage.create(
             room = room,
-            member = room.findOwner(),
+            member = room.members.find { it.member.id == member.id }!!,
             text = req.text
         )
 
+        this.roomRepo.save(room)
         this.roomMessageRepo.save(newRoomMessage)
 
         messagingTemplate.convertAndSend(
